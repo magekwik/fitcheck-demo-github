@@ -1,0 +1,16 @@
+name: Magekwik FitCheck
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  fitcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: magekwik/fitcheck@v1
+        with:
+          fail-on: blocked
