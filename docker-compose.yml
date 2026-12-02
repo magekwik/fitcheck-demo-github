@@ -4,7 +4,7 @@ services:
     volumes:
       - ./:/var/www/html
   db:
-    image: mariadb:10.6.21
+    image: mariadb:11.6
     environment:
       MARIADB_DATABASE: magento
   opensearch:
